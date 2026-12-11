@@ -1,6 +1,6 @@
 cask "macsound" do
-  version "1.0.0"
-  sha256 "301563d2df7f00b1de2041bf8958e9918be26fd815cbe9105457211efa992177"
+  version "1.1.0"
+  sha256 "d4ed1bfa07e27df7a59318cd5aaa3c5e9c1ddf56c509c7852f6b5da80f87efb9"
 
   url "https://github.com/TufaylAhmed/MacSound/releases/download/v#{version}/MacSound-#{version}.zip"
   name "MacSound"
